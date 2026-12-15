@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-13 by Central Bank of Kuwait — 134 rates, first 60 shown. Updated 2026-12-13.</summary>
+<summary>Table as text: published 2026-12-14 by Central Bank of Kuwait — 134 rates, first 60 shown. Updated 2026-12-15.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -42,58 +42,58 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | AMD | KWD | reference | 0.000863 |
 | AOA | KWD | reference | 0.000336 |
 | ARS | KWD | reference | 0.00019 |
-| AUD | KWD | reference | 0.20208 |
+| AUD | KWD | reference | 0.20179 |
 | AZN | KWD | reference | 0.182206 |
-| BAM | KWD | reference | 0.170605 |
+| BAM | KWD | reference | 0.170699 |
 | BBD | KWD | reference | 0.154597 |
-| BDT | KWD | reference | 0.002488 |
+| BDT | KWD | reference | 0.002482 |
 | BGN | KWD | reference | 0.183033 |
 | BHD | KWD | reference | 0.823625 |
 | BIF | KWD | reference | 0.000103 |
 | BMD | KWD | reference | 0.30975 |
-| BND | KWD | reference | 0.238866 |
+| BND | KWD | reference | 0.238784 |
 | BOB | KWD | reference | 0.025802 |
 | BRL | KWD | reference | 0.053916 |
 | BSD | KWD | reference | 0.30975 |
 | BTN | KWD | reference | 0.003353 |
 | BWP | KWD | reference | 0.021729 |
 | BZD | KWD | reference | 0.154489 |
-| CAD | KWD | reference | 0.215366 |
+| CAD | KWD | reference | 0.215426 |
 | CDF | KWD | reference | 0.000134 |
 | CHF | KWD | reference | 0.358902 |
 | CLP | KWD | reference | 0.000303 |
-| CNY | KWD | reference | 0.04636 |
+| CNY | KWD | reference | 0.046349 |
 | COP | KWD | reference | 0.000089 |
 | CRC | KWD | reference | 0.0007 |
 | CUP | KWD | reference | 0.012906 |
-| CVE | KWD | reference | 0.003021 |
-| CZK | KWD | reference | 0.013642 |
+| CVE | KWD | reference | 0.003023 |
+| CZK | KWD | reference | 0.013653 |
 | DJF | KWD | reference | 0.001739 |
-| DKK | KWD | reference | 0.044684 |
+| DKK | KWD | reference | 0.044709 |
 | DOP | KWD | reference | 0.005003 |
 | DZD | KWD | reference | 0.002228 |
 | ECS | KWD | reference | 0.000012 |
-| EGP | KWD | reference | 0.005711 |
+| EGP | KWD | reference | 0.005733 |
 | ERN | KWD | reference | 0.020547 |
 | ETB | KWD | reference | 0.001918 |
-| EUR | KWD | reference | 0.334019 |
-| FJD | KWD | reference | 0.133735 |
-| GBP | KWD | reference | 0.400274 |
+| EUR | KWD | reference | 0.334205 |
+| FJD | KWD | reference | 0.133611 |
+| GBP | KWD | reference | 0.400228 |
 | GEL | KWD | reference | 0.119482 |
-| GHS | KWD | reference | 0.026239 |
+| GHS | KWD | reference | 0.025921 |
 | GMD | KWD | reference | 0.004141 |
 | GNF | KWD | reference | 0.000035 |
 | GTQ | KWD | reference | 0.040464 |
 | GYD | KWD | reference | 0.001479 |
-| HKD | KWD | reference | 0.039559 |
+| HKD | KWD | reference | 0.039552 |
 | HNL | KWD | reference | 0.011528 |
 | HTG | KWD | reference | 0.002362 |
-| HUF | KWD | reference | 0.000908 |
+| HUF | KWD | reference | 0.000909 |
 | IDR | KWD | reference | 0.000017 |
-| INR | KWD | reference | 0.003353 |
+| INR | KWD | reference | 0.003354 |
 | IQD | KWD | reference | 0.000204 |
 | IRR | KWD | reference | 0.000007 |
-| ISK | KWD | reference | 0.002442 |
+| ISK | KWD | reference | 0.002443 |
 | JMD | KWD | reference | 0.001948 |
 | JOD | KWD | reference | 0.436883 |
 
